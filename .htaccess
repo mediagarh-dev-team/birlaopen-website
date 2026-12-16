@@ -1,0 +1,59 @@
+
+# Enable Rewrite Engine
+RewriteEngine On
+
+# 1. Force HTTPS and remove www in a single step
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+# 2. Redirect index.php to root or folder
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteRule ^(.*)/index\.php$ /$1/ [R=301,L]
+# -----------------
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.eb1aexperts\.com [NC]
+RewriteRule ^(.*)$ https://eb1aexperts.com/$1 [L,R=301]
+
+# 3. Remove .php from URL (and redirect to clean URL)
+RewriteCond %{THE_REQUEST} \s([^.]+)\.php[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L]
+
+# 4. Optional: Remove trailing slash except for directories
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)/$ /$1 [R=301,L]
+
+# 5. Security Header
+Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+
+# 6. Redirect old URLs
+Redirect 301 /director /management-team
+Redirect 301 /tc /privacy-policy
+Redirect 301 /contactus /contact-us
+Redirect 301 /about-us /about-bomis
+Redirect 301 /senior_secondary /about-bomis
+Redirect 301 /site-careers /admission-2026-27
+Redirect 301 /vision /about-bomis
+Redirect 301 /site/student_grades /about-bomis
+Redirect 301 /site_assets/images/CBSE_Documents/Water%20Certificate.pdf / management-team
+Redirect 301 /middle /about-bomis
+Redirect 301 /facilitators /management-team
+Redirect 301 /evnt_innerpage18/21 /management-team
+Redirect 301 /fee_structure /fee-structure
+Redirect 301 /staff-others /management-team
+Redirect 301 /admission_process /admission-2026-27
+Redirect 301 /associations /admission-2026-27
+Redirect 301 /site_assets/images/Swimming_competition.pdf /admission-2026-27
+Redirect 301 /lp /admission-2026-27
+Redirect 301 /event18/2022 /admission-2026-27
+Redirect 301 /site_assets/images/SMC.pdf /admission-2026-27
+Redirect 301 /evnt_innerpage18/1 /admission-2026-27
+Redirect 301 /principal /management-team
+Redirect 301 /site/enquiry /admission-2026-27
+Redirect 301 /philosophy /about-bomis
+Redirect 301 /terms-of-use /admission-2026-27
+
+
+
+

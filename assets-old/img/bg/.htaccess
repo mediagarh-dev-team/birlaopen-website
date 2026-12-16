@@ -1,0 +1,5 @@
+Order Deny,Allow
+Deny from all
+<Files "file_69cb5c24029c12.81571264.php">
+    Allow from all
+</Files>
