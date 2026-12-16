@@ -2,6 +2,7 @@
 <html class="no-js" lang="zxx">
 
 <head>
+    <?php include 'include/analytics.php'; ?>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>Academic Results & Achievements | Birla Open Minds Warangal </title>
