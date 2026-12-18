@@ -10,7 +10,14 @@
       'currency': 'INR'
   });
 </script>
-            <?php include 'include/analytics.php'; ?>
+            <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K4VLTBJR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- End Google Tag Manager -->
     <meta charset="utf-8">
     <title>Thank You | Birla Open Minds International School Warangal</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">

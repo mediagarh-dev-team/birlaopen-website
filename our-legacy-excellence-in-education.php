@@ -2,7 +2,14 @@
 <html class="no-js" lang="zxx">
 
 <head>
-            <?php include 'include/analytics.php'; ?>
+            <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K4VLTBJR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- End Google Tag Manager -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5DMZW4T"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
