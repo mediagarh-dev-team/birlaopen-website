@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="assets/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -30,154 +30,27 @@
     <!-- header area -->
     <?php include 'include/header.php';?>
     <!-- header area end -->
-    <div class="th-hero-wrapper hero-1" id="hero">
-        <style>
-            [data-overlay="title"]:before {
-                background-color: #61131675 !important;
-            }
+  <section class="bomx-hero" id="hero">
+    <video class="bomx-hero__video" autoplay muted loop playsinline >
+        <!-- 👇 yahan apna video URL daal dena -->
+        <source src="assets/img/hero/Hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="bomx-hero__overlay"></div>
 
-            .admission-main .modal-body {
-                padding: 26px;
-            }
-
-            .admission-main .btn-close {
-                top: -4px;
-                right: 12px;
-
-            }
-        </style>
-        <div class="hero-slider-1 th-carousel" data-fade="true" data-slide-show="1" data-md-slide-show="1"
-            data-dots="true">
-            <div class="th-hero-slide">
-                <div class="th-hero-bg" data-overlay="title" data-opacity="8"
-                    data-bg-src="assets/img/new-images/slider4-1.jpg"></div>
-                <div class="container">
-                    <div class="row align-items-center justify-content-center">
-                        <div class="col-md-6">
-                            <div class="hero-style1">
-                                <!-- <span class="hero-subtitle" data-ani="slideinleft"
-                                    data-ani-delay="0.1s"><span>35% OFF</span> LEARN FROM TODAY</span> -->
-                                <h1 class="hero-title text-white" data-ani="slideinleft" data-ani-delay="0.4s">
-                                    Admissions Open 2027-28 | Nursery to Grade XII.</h1>
-                                <p class="hero-text" data-ani="slideinleft" data-ani-delay="0.6s">Warangal’s Most
-                                    Awarded CBSE School.</p>
-                                <div class="btn-group" data-ani="slideinleft" data-ani-delay="0.8s"><a
-                                        href="co-curricular-activities.php" class="th-btn style3">Get Started<i
-                                            class="fas fa-arrow-right ms-2"></i></a></div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 text-lg-end text-center">
-                            <div class="hero-img1"><img src="assets/img/new-images/slider4-3.jpg" alt="hero"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-shape shape1"><img src="assets/img/hero/shape_1_1.png" alt="shape"></div>
-                <div class="hero-shape shape2"><img src="assets/img/hero/shape_1_2.png" alt="shape"></div>
-                <div class="hero-shape shape3"></div>
-                <div class="hero-shape shape4 shape-mockup jump-reverse" data-right="3%" data-bottom="7%"><img
-                        src="assets/img/hero/shape_1_3.png" alt="shape"></div>
-                <div class="hero-shape shape5 shape-mockup jump-reverse" data-left="0" data-bottom="0"><img
-                        src="assets/img/hero/shape_1_4.png" alt="shape"></div>
-            </div>
-            <div class="th-hero-slide">
-                <div class="th-hero-bg" data-overlay="title" data-opacity="8"
-                    data-bg-src="assets/img/new-images/Homebanner3.jpg"></div>
-                <div class="container">
-                    <div class="row align-items-center justify-content-center">
-                        <div class="col-md-6">
-                            <div class="hero-style1">
-                                <!-- <span class="hero-subtitle" data-ani="slideinleft"
-                                    data-ani-delay="0.1s"><span>35% OFF</span> LEARN FROM TODAY</span> -->
-                                <h1 class="hero-title text-white" data-ani="slideinleft" data-ani-delay="0.4s">
-                                    Nurturing Holistic Growth</h1>
-                                <p class="hero-text" data-ani="slideinleft" data-ani-delay="0.6s">We foster well-rounded
-                                    individuals by balancing intellectual growth with the essential life skills required
-                                    for success.</p>
-                                <div class="btn-group" data-ani="slideinleft" data-ani-delay="0.8s"><a
-                                        href="co-curricular-activities.php" class="th-btn style3">Get Started<i
-                                            class="fas fa-arrow-right ms-2"></i></a></div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 text-lg-end text-center">
-                            <div class="hero-img1"><img src="assets/img/new-images/slider1.jpg" alt="hero"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-shape shape1"><img src="assets/img/hero/shape_1_1.png" alt="shape"></div>
-                <div class="hero-shape shape2"><img src="assets/img/hero/shape_1_2.png" alt="shape"></div>
-                <div class="hero-shape shape3"></div>
-                <div class="hero-shape shape4 shape-mockup jump-reverse" data-right="3%" data-bottom="7%"><img
-                        src="assets/img/hero/shape_1_3.png" alt="shape"></div>
-                <div class="hero-shape shape5 shape-mockup jump-reverse" data-left="0" data-bottom="0"><img
-                        src="assets/img/hero/shape_1_4.png" alt="shape"></div>
-            </div>
-            <div class="th-hero-slide">
-                <div class="th-hero-bg" data-overlay="title" data-opacity="8"
-                    data-bg-src="assets/img/new-images/Homebanner4.jpg"></div>
-                <div class="container">
-                    <div class="row align-items-center justify-content-center">
-                        <div class="col-md-6">
-                            <div class="hero-style1">
-                                <!-- <span class="hero-subtitle" data-ani="slideinleft"
-                                    data-ani-delay="0.1s"><span>35% OFF</span> LEARN FROM TODAY</span> -->
-                                <h1 class="hero-title text-white" data-ani="slideinleft" data-ani-delay="0.4s">Leading
-                                    AI Revolution the Futuristic AI Readiness (FAIR) way</h1>
-                                <p class="hero-text" data-ani="slideinleft" data-ani-delay="0.6s">We do not raise
-                                    robots; we raise "Masters of Robots" who command technology to enhance human
-                                    creativity and solving real-world problems.
-                                </p>
-                                <div class="btn-group" data-ani="slideinleft" data-ani-delay="0.8s"><a
-                                        href="the-Fair-advantage.php" class="th-btn style3">Get Started<i
-                                            class="fas fa-arrow-right ms-2"></i></a></div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 text-lg-end text-center">
-                            <div class="hero-img1"><img src="assets/img/new-images/slider4.jpg" alt="hero"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-shape shape1"><img src="assets/img/hero/shape_1_1.png" alt="shape"></div>
-                <div class="hero-shape shape2"><img src="assets/img/hero/shape_1_2.png" alt="shape"></div>
-                <div class="hero-shape shape3"></div>
-                <div class="hero-shape shape4 shape-mockup jump-reverse" data-right="3%" data-bottom="7%"><img
-                        src="assets/img/hero/shape_1_3.png" alt="shape"></div>
-                <div class="hero-shape shape5 shape-mockup jump-reverse" data-left="0" data-bottom="0"><img
-                        src="assets/img/hero/shape_1_4.png" alt="shape"></div>
-            </div>
-            <div class="th-hero-slide">
-                <div class="th-hero-bg" data-overlay="title" data-opacity="8"
-                    data-bg-src="assets/img/new-images/Homebanner5.jpg"></div>
-                <div class="container">
-                    <div class="row align-items-center justify-content-center">
-                        <div class="col-md-6">
-                            <div class="hero-style1">
-                                <!-- <span class="hero-subtitle" data-ani="slideinleft"
-                                    data-ani-delay="0.1s"><span>35% OFF</span> LEARN FROM TODAY</span> -->
-                                <h1 class="hero-title text-white" data-ani="slideinleft" data-ani-delay="0.4s">
-                                    Integrated Academic Excellence</h1>
-                                <p class="hero-text" data-ani="slideinleft" data-ani-delay="0.6s">We fuse academic rigor
-                                    with creative Literary Fests and Science Fairs, transforming passive learners into
-                                    active, creative thinkers</p>
-                                <div class="btn-group" data-ani="slideinleft" data-ani-delay="0.8s"><a
-                                        href="curricular-extensions.php" class="th-btn style3">Get Started<i
-                                            class="fas fa-arrow-right ms-2"></i></a></div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 text-lg-end text-center">
-                            <div class="hero-img1"><img src="assets/img/new-images/slider3.jpg" alt="hero"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-shape shape1"><img src="assets/img/hero/shape_1_1.png" alt="shape"></div>
-                <div class="hero-shape shape2"><img src="assets/img/hero/shape_1_2.png" alt="shape"></div>
-                <div class="hero-shape shape3"></div>
-                <div class="hero-shape shape4 shape-mockup jump-reverse" data-right="3%" data-bottom="7%"><img
-                        src="assets/img/hero/shape_1_3.png" alt="shape"></div>
-                <div class="hero-shape shape5 shape-mockup jump-reverse" data-left="0" data-bottom="0"><img
-                        src="assets/img/hero/shape_1_4.png" alt="shape"></div>
-            </div>
+    <div class="container">
+        <div class="bomx-hero__content">
+            <p class="bomx-hero__tag">
+                Nursery to G-12 <span>|</span> Birla Integrated Curriculum <span>|</span> Day &amp; Residential School
+            </p>
+            <h1 class="bomx-hero__title">A School Where Every Day Brings <span>New Learning</span></h1>
+            <p class="bomx-hero__text">
+                At Birla Open Minds Warangal, children learn, explore and build skills through a balanced
+                approach to academics, technology and co-curricular activities.
+            </p>
+            <a href="contact-us.php" class="bomx-hero__btn">Get Started <i class="fas fa-arrow-right"></i></a>
         </div>
     </div>
+</section>
     <div class="ptb-60">
         <div class="container">
             <div class="category-sec-wrap">
@@ -1403,315 +1276,62 @@
             </div>
         </div>
     </section> -->
-    <section class="testi-area-1 overflow-hidden ptb-60" data-bg-src="assets/img/bg/testi_bg_1.png">
-        <!-- <div class="shape-mockup testi-bg-shape1 jump" data-right="0" data-top="50%"><img
-                src="assets/img/testimonial/testi-bg-shape_1_1.png" alt="img"></div> -->
-        <!-- <div class="shape-mockup testi-bg-shape2 spin" data-left="0" data-top="15%"><img
-                src="assets/img/testimonial/testi-bg-shape_1_2.png" alt="img"></div> -->
-        <!-- Slick CSS -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Voices of BOMIS -->
+<section class="bomv" id="voices">
+    <div class="container">
+        <div class="bomv__wrap">
 
-        <!-- jQuery (required) -->
-        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-        <style>
-            .instagram-slider {
-                margin: 40px 0;
-            }
-
-            .instagram {
-                padding: 10px;
-                transition: transform 0.3s ease;
-            }
-
-            .instagram iframe {
-                width: 100% !important;
-                /* height: 420px !important; */
-                border-radius: 15px;
-                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-            }
-
-            /* Center slide highlight */
-            .slick-center .instagram {
-                transform: scale(1.05);
-            }
-
-            /* Arrows */
-            .custom-arrow {
-                position: absolute;
-                top: 45%;
-                z-index: 10;
-                background: #fff;
-                border: none;
-                width: 45px;
-                height: 45px;
-                border-radius: 50%;
-                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-                cursor: pointer;
-                transition: 0.3s;
-            }
-
-            .custom-arrow i {
-                font-size: 18px;
-                color: #333;
-            }
-
-            .custom-arrow:hover {
-                background: #000;
-            }
-
-            .custom-arrow:hover i {
-                color: #fff;
-            }
-
-            /* Position */
-            .slick-prev {
-                left: -20px;
-            }
-
-            .slick-next {
-                right: -20px;
-            }
-
-            /* Hide default arrows */
-            .slick-prev:before,
-            .slick-next:before {
-                display: none;
-            }
-        </style>
-        <div class="container">
-            <div class="title-area text-center mb-20"><span class="sub-title"><i class="fal fa-book me-2"></i> Our
-                    Parents Testimonials</span>
-                <h2 class="sec-title">Voices of BOMIS</h2>
-            </div>
-            <div class="instagram-slider">
-
-                <div class="instagram">
-                    <blockquote class="instagram-media"
-                        data-instgrm-permalink="https://www.instagram.com/reel/DNiFf9lPT1u/" data-instgrm-version="14">
-                    </blockquote>
-                </div>
-
-                <div class="instagram">
-                    <blockquote class="instagram-media"
-                        data-instgrm-permalink="https://www.instagram.com/reel/DJl1CJUvRV_/">
-                    </blockquote>
-                </div>
-
-                <div class="instagram">
-                    <blockquote class="instagram-media"
-                        data-instgrm-permalink="https://www.instagram.com/reel/DJD8LlXtsgc/">
-                    </blockquote>
-                </div>
-
-                <div class="instagram">
-                    <blockquote class="instagram-media"
-                        data-instgrm-permalink="https://www.instagram.com/reel/DDuFBVnP6WH/">
-                    </blockquote>
-                </div>
-
-                <div class="instagram">
-                    <blockquote class="instagram-media"
-                        data-instgrm-permalink="https://www.instagram.com/reel/DVfA-tgjxb-/">
-                    </blockquote>
-                </div>
-
+            <div class="bomv__head">
+                <h2 class="bomv__title">Our Parents Testimonials</h2>
+                <p class="bomv__sub">Voices of BOMIS</p>
             </div>
 
-            <!-- Instagram script ONLY ONCE -->
-            <script async src="https://www.instagram.com/embed.js"></script>
-            <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+            <div class="bomv__slider">
+                <div class="bomv__viewport">
+                    <div class="bomv__track">
 
-            <script>
-                $(document).ready(function () {
-                    $('.instagram-slider').slick({
-                        slidesToShow: 4,
-                        slidesToScroll: 1,
-                        autoplay: true,
-                        autoplaySpeed: 2000,
-                        speed: 800,
-                        cssEase: 'ease-in-out',
-                        pauseOnHover: true,
-                        pauseOnFocus: false,
-                        dots: false,
-                        arrows: true,
-                        centerMode: true,
-                        centerPadding: '0px',
-                        prevArrow: '<button class="slick-prev custom-arrow"><i class="fas fa-chevron-left"></i></button>',
-                        nextArrow: '<button class="slick-next custom-arrow"><i class="fas fa-chevron-right"></i></button>',
-                        responsive: [
-                            {
-                                breakpoint: 1200,
-                                settings: { slidesToShow: 3 }
-                            },
-                            {
-                                breakpoint: 768,
-                                settings: { slidesToShow: 2, centerMode: false }
-                            },
-                            {
-                                breakpoint: 576,
-                                settings: { slidesToShow: 1, centerMode: false }
-                            }
-                        ]
-                    });
-
-                    setTimeout(function () {
-                        if (window.instgrm) {
-                            window.instgrm.Embeds.process();
-                        }
-                    }, 1000);
-                });
-            </script>
-            <!-- <div class="row">
-                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12">
-                    <div class="instagram">
-
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DNiFf9lPT1u/"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:1px; padding:0; width:100%;">
-                        </blockquote>
-
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DJl1CJUvRV_/"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DJD8LlXtsgc/"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DDuFBVnP6WH/"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DVfA-tgjxb-/?utm_source=ig_web_copy_link"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DWHCPIdD9sC/?igsh=a2k5MHRiMnE4aGJ4"
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DV7Ultcj98D/?igsh=MTNmajhlOWt5NmZqYQ=="
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-12">
-                    <div class="instagram">
-                        <blockquote class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DVXfhTMDy5V/?igsh=bWVzcGJjZHcyaWk="
-                            data-instgrm-version="14"
-                            style="background:#FFF; border:0; margin:0; padding:0; width:100%;">
-                        </blockquote>
-                        <script async src="https://www.instagram.com/embed.js"></script>
-                    </div>
-                </div>
-
-            </div> -->
-            <!-- <div class="row">
-                <div class="col-xl-12">
-                    <div class="th-carousel testi-slider1 dot-style2 row" id="testimonial-slider1" data-slide-show="2"
-                        data-ml-slide-show="2" data-lg-slide-show="1" data-md-slide-show="1" data-dots="true"
-                        data-arrows="false">
-                        <div class="col-lg-6">
-                            <div class="testi-box">
-                                <div class="testi-box-bg-shape"><svg width="150" height="137" viewBox="0 0 150 137"
-                                        fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M0 9.99951C0 4.47666 4.47715 -0.000488281 10 -0.000488281H140C145.523 -0.000488281 150 4.47666 150 9.99951V10.5803C150 13.3951 148.814 16.0796 146.732 17.9747L18.8619 134.394C17.0205 136.07 14.6199 137 12.1297 137H10C4.47715 137 0 132.522 0 127V9.99951Z"
-                                            fill="#611316" />
-                                    </svg></div>
-                                <div class="testi-box_content">
-                                    <div class="testi-box_img"><img src="assets/img/new-images/testimonials1.JPG"
-                                            alt="Avater" style="width: 78px;"></div>
-                                    <p class="testi-box_text">“BOMIS has transformed my daughter confidence. The
-                                        teachers
-                                        truly care about his individual interests, and the robotics lab is his favorite
-                                        place on earth!”</p>
-                                </div>
-                                <div class="testi-box_bottom">
-                                    <div>
-                                        <h3 class="testi-box_name">Priya Reddy</h3><span class="testi-box_desig">Parent,
-                                            Grade 4</span>
-                                    </div>
-                                    <div class="testi-box_review"><i class="fa-solid fa-star-sharp"></i> <i
-                                            class="fa-solid fa-star-sharp"></i> <i class="fa-solid fa-star-sharp"></i>
-                                        <i class="fa-solid fa-star-sharp"></i> <i class="fa-solid fa-star-sharp"></i>
-                                        (4.7)
-                                    </div>
-                                </div>
+                        <!-- Video 1 -->
+                        <div class="bomv__slide">
+                            <div class="bomv__card">
+                                <video preload="metadata" playsinline poster="assets/img/hero/user-new-img-1.webp">
+                                    <source src="assets/img/hero/video-testmonial-1.mp4" type="video/mp4">
+                                </video>
+                                <button type="button" class="bomv__play" aria-label="Play video"></button>
                             </div>
                         </div>
-                        <div class="col-lg-6">
-                            <div class="testi-box">
-                                <div class="testi-box-bg-shape"><svg width="150" height="137" viewBox="0 0 150 137"
-                                        fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path
-                                            d="M0 9.99951C0 4.47666 4.47715 -0.000488281 10 -0.000488281H140C145.523 -0.000488281 150 4.47666 150 9.99951V10.5803C150 13.3951 148.814 16.0796 146.732 17.9747L18.8619 134.394C17.0205 136.07 14.6199 137 12.1297 137H10C4.47715 137 0 132.522 0 127V9.99951Z"
-                                            fill="#611316" />
-                                    </svg></div>
-                                <div class="testi-box_content">
-                                    <div class="testi-box_img"><img src="assets/img/new-images/testimonials2.JPG"
-                                            alt="Avater" style="width: 78px;"></div>
-                                    <p class="testi-box_text">“I love the way we learn here. It's not just memorizing
-                                        books we do projects, act out history, and even use AI to learn.”</p>
-                                </div>
-                                <div class="testi-box_bottom">
-                                    <div>
-                                        <h3 class="testi-box_name">Arjun Rao</h3><span class="testi-box_desig">Student,
-                                            Grade 8</span>
-                                    </div>
-                                    <div class="testi-box_review"><i class="fa-solid fa-star-sharp"></i> <i
-                                            class="fa-solid fa-star-sharp"></i> <i class="fa-solid fa-star-sharp"></i>
-                                        <i class="fa-solid fa-star-sharp"></i> <i class="fa-solid fa-star-sharp"></i>
-                                        (4.7)
-                                    </div>
-                                </div>
+
+                        <!-- Video 2 -->
+                        <div class="bomv__slide">
+                            <div class="bomv__card">
+                                <video preload="metadata" playsinline poster="assets/img/hero/user-new-img-2.webp">
+                                    <source src="assets/img/hero/video-testmonial-2.mp4" type="video/mp4">
+                                </video>
+                                <button type="button" class="bomv__play" aria-label="Play video"></button>
                             </div>
                         </div>
+
+                        <!-- Video 3 -->
+                        <!-- <div class="bomv__slide">
+                            <div class="bomv__card">
+                                <video preload="metadata" playsinline poster="assets/img/hero/user-new-img-3.webp">
+                                    <source src="assets/img/hero/video-testmonial-3.mp4" type="video/mp4">
+                                </video>
+                                <button type="button" class="bomv__play" aria-label="Play video"></button>
+                            </div>
+                        </div> -->
                     </div>
                 </div>
-            </div> -->
+
+                <div class="bomv__nav">
+                    <button type="button" class="bomv__arrow bomv__prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <div class="bomv__dots"></div>
+                    <button type="button" class="bomv__arrow bomv__next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
         </div>
-    </section>
+    </div>
+</section>
     <section class="overflow-hidden ptb-60" id="blog-sec">
         <div class="container">
             <div class="mb-35 text-center text-md-start">
@@ -1936,6 +1556,131 @@ if (isset($_GET['status'])) {
     <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
     <script src="assets/js/app.min.js"></script>
     <script src="assets/js/main.js"></script>
+    <script>
+(function () {
+    var root = document.querySelector('.bomv');
+    if (!root) return;
+
+    var track   = root.querySelector('.bomv__track');
+    var slides  = Array.prototype.slice.call(root.querySelectorAll('.bomv__slide'));
+    var cards   = Array.prototype.slice.call(root.querySelectorAll('.bomv__card'));
+    var videos  = Array.prototype.slice.call(root.querySelectorAll('.bomv__card video'));
+    var prevBtn = root.querySelector('.bomv__prev');
+    var nextBtn = root.querySelector('.bomv__next');
+    var dotsBox = root.querySelector('.bomv__dots');
+
+    var index = 0, timer = null, DELAY = 3500, startX = null;
+
+    function perView() {
+        return parseInt(getComputedStyle(root).getPropertyValue('--per-view'), 10) || 1;
+    }
+    function maxIndex() { return Math.max(0, slides.length - perView()); }
+    function gap() { return parseFloat(getComputedStyle(track).columnGap) || 0; }
+    function isPlaying() {
+        return videos.some(function (v) { return !v.paused && !v.ended; });
+    }
+
+    function buildDots() {
+        dotsBox.innerHTML = '';
+        for (var i = 0; i <= maxIndex(); i++) {
+            (function (n) {
+                var d = document.createElement('button');
+                d.type = 'button';
+                d.className = 'bomv__dot';
+                d.setAttribute('aria-label', 'Go to slide ' + (n + 1));
+                d.addEventListener('click', function () { manual(n); });
+                dotsBox.appendChild(d);
+            })(i);
+        }
+    }
+
+    function go(i) {
+        index = Math.min(Math.max(i, 0), maxIndex());
+        var step = slides[0].offsetWidth + gap();
+        track.style.transform = 'translateX(' + (-index * step) + 'px)';
+        Array.prototype.forEach.call(dotsBox.children, function (d, n) {
+            d.classList.toggle('is-active', n === index);
+        });
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === maxIndex();
+    }
+
+    function pauseAll() {
+        videos.forEach(function (v) { v.pause(); });
+    }
+
+    // autoplay: video chal raha ho to slide nahi hoga
+    function start() {
+        stop();
+        timer = setInterval(function () {
+            if (isPlaying()) return;
+            go(index >= maxIndex() ? 0 : index + 1);
+        }, DELAY);
+    }
+    function stop() { clearInterval(timer); timer = null; }
+
+    function manual(i) {
+        pauseAll();
+        go(i);
+        start();
+    }
+
+    prevBtn.addEventListener('click', function () { manual(index - 1); });
+    nextBtn.addEventListener('click', function () { manual(index + 1); });
+
+    // video logic
+    cards.forEach(function (card, n) {
+        var video = videos[n];
+        var btn = card.querySelector('.bomv__play');
+
+        btn.addEventListener('click', function () {
+            video.controls = true;
+            video.play();
+        });
+
+        video.addEventListener('play', function () {
+            // ek time pe sirf ek video
+            videos.forEach(function (v) { if (v !== video) v.pause(); });
+            card.classList.add('is-playing');
+            stop();
+        });
+
+        video.addEventListener('pause', function () {
+            if (!video.ended && video.seeking) return;
+            card.classList.remove('is-playing');
+            if (!isPlaying()) start();
+        });
+
+        video.addEventListener('ended', function () {
+            card.classList.remove('is-playing');
+            video.controls = false;
+            if (!isPlaying()) start();
+        });
+    });
+
+    // swipe (mobile/tablet)
+    track.addEventListener('touchstart', function (e) {
+        startX = e.touches[0].clientX;
+    }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+        if (startX === null) return;
+        var diff = e.changedTouches[0].clientX - startX;
+        startX = null;
+        if (Math.abs(diff) > 50) manual(diff < 0 ? index + 1 : index - 1);
+    }, { passive: true });
+
+    // resize
+    var rt;
+    window.addEventListener('resize', function () {
+        clearTimeout(rt);
+        rt = setTimeout(function () { buildDots(); go(index); }, 150);
+    });
+
+    buildDots();
+    go(0);
+    start();
+})();
+</script>
 </body>
 
 </html>

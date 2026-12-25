@@ -271,23 +271,15 @@
                                         <li><a href="index.php">Home</a></li>
                                         <li class="menu-item-has-children"><a href="about-bomis.php">About BOMIS</a>
                                             <ul class="sub-menu">
-                                                <li><a href="about-bomis.php#Why-BOMIS">Why BOMIS</a></li>
                                                 <li class="menu-item-has-children"><a
-                                                        href="about-bomis.php#philosophy">Philosophy</a>
-                                                    <ul class="sub-menu">
-                                                        <li><a href="about-bomis.php#philosophy">Vision</a></li>
-                                                        <li><a href="about-bomis.php#philosophy">Mission</a></li>
-                                                        <li><a href="about-bomis.php#philosophy">Values</a></li>
-                                                    </ul>
+                                                        href="management-team.php">Management Team</a>
                                                 </li>
-                                                <li class="menu-item-has-children"><a
-                                                        href="about-bomis.php#People">People</a>
-                                                    <ul class="sub-menu">
-                                                        <li><a href="management-team.php">Management Team</a></li>
-                                                        <li><a href="faculty.php">Faculty</a></li>
-                                                    </ul>
+                                                 <li class="menu-item-has-children"><a
+                                                        href="achievements.php">Awards & Achievements</a>
                                                 </li>
-                                                 <li><a href="careers.php">Careers</a></li>
+                                                 <li class="menu-item-has-children"><a
+                                                        href="#">Photo Gallery</a>
+                                                </li>
                                             </ul>
                                         </li>
 
